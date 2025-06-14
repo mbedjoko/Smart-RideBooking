@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Home_screen_Driver">
+
+    <!-- FrameLayout for Fragments -->
+    <FrameLayout
+        android:id="@+id/frame_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Search Bar (AutoComplete Fragment inside CardView) -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/autoCompleteFragment"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+    android:layout_margin="10dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:background="@color/white">
+
+
+    <!-- Fragment placeholder: Don't directly place AutocompleteSupportFragment here -->
+    <!-- You will add this programmatically in the Java code -->
+</androidx.cardview.widget.CardView>
+
+
+    <!-- Bottom Navigation -->
+<com.google.android.material.bottomappbar.BottomAppBar
+android:id="@+id/bottom_app_bar"
+android:layout_width="match_parent"
+android:layout_height="62dp"
+android:layout_gravity="bottom"
+android:background="@color/white"
+app:fabCradleMargin="10dp"
+app:fabCradleRoundedCornerRadius="50dp">
+
+<com.google.android.material.bottomnavigation.BottomNavigationView
+    android:id="@+id/bottomNavigationView"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="20dp"
+    android:background="@android:color/transparent"
+    app:labelVisibilityMode="labeled"
+    app:menu="@menu/button_menu" />
+
+</com.google.android.material.bottomappbar.BottomAppBar>
+
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "616048850130",
+    "project_id": "smart-ride-booking-backend",
+    "storage_bucket": "smart-ride-booking-backend.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616048850130:android:971e164a374c839161a90b",
+        "android_client_info": {
+          "package_name": "com.project.smart_ride_booking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN0f9rv9am4F_Xr_LSBAOHMF6T4dg-tOM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
