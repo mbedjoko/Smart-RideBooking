@@ -473,7 +473,7 @@ public class   TestDriverMapsActivity extends FragmentActivity implements OnMapR
         String url = "https://maps.googleapis.com/maps/api/directions/json?origin=" +
                 origin.latitude + "," + origin.longitude +
                 "&destination=" + destination.latitude + "," + destination.longitude +
-                "&key=AIzaSyAcbChk737cnpkYwKtopczh2bqw8AfU8bs"; // Replace with your actual API key
+                "&key=" + BuildConfig.MAPS_API_KEY;
 
         new FetchURL(new FetchURL.DirectionsCallback() {
             @Override
