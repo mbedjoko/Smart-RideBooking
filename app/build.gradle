@@ -30,7 +30,15 @@ android {
     }
     buildFeatures {
         viewBinding true
+        buildConfig true
     }
+}
+
+// API keys are read from secrets.properties (git-ignored).
+// local.defaults.properties provides placeholders so the project still builds without it.
+secrets {
+    propertiesFileName = "secrets.properties"
+    defaultPropertiesFileName = "local.defaults.properties"
 }
 
 dependencies {

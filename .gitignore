@@ -13,3 +13,7 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# API keys (see README)
+secrets.properties
+.idea/
