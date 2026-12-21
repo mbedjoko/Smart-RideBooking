@@ -1,22 +1,22 @@
-# 🚖 Smart Ride Booking App
+# Smart Ride Booking App
 
 A smart transportation and ride booking solution for rural, semi-urban, and urban communities in Cameroon.
 It helps users find available vehicles (bikes, taxis, buses), check seat availability, pricing, and book rides in real-time.
 
 ---
 
-## 📱 Features
+## Features
 
-* 🗺️ Live map with GPS tracking
-* 📍 Pickup and drop-off location selection
-* 🚗 Real-time vehicle availability and status
-* 💬 Ride request and confirmation
-* 🔐 User authentication and profile management
-* 📊 Booking history and trip summary
+* Live map with GPS tracking
+* Pickup and drop-off location selection
+* Real-time vehicle availability and status
+* Ride request and confirmation
+* User authentication and profile management
+* Booking history and trip summary
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Language:** Java
 * **IDE:** Android Studio
@@ -26,7 +26,7 @@ It helps users find available vehicles (bikes, taxis, buses), check seat availab
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. Clone the repo:
 
@@ -42,22 +42,22 @@ It helps users find available vehicles (bikes, taxis, buses), check seat availab
 
 ---
 
-## 📷 Screenshots (optional)
+## Screenshots (optional)
 
 *Add screenshots of your app's UI here for visual context.*
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Pull requests are welcome. For major changes, please open an issue first to discuss what you’d like to change.
 
 ---
 
-## 📩 Contact
+## Contact
 
-Made with ❤️ by **Mike Bedjoks**
-📧 Email: `m.mekeme@yahoo.com`
-🌍 GitHub: [@MikeBedjoks](https://github.com/mbedjoko)
+Made by **Mike Bedjoks**
+Email: `m.mekeme@yahoo.com`
+GitHub: [@MikeBedjoks](https://github.com/mbedjoko)
 
 
