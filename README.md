@@ -20,7 +20,7 @@ It helps users find available vehicles (bikes, taxis, buses), check seat availab
 
 * **Language:** Java
 * **IDE:** Android Studio
-* **Backend:** Firebase (Realtime Database & Auth)
+* **Backend:** Firebase (Authentication & Cloud Firestore)
 * **APIs:** Google Maps API, OpenRouteService
 * **UI:** Material Design
 
@@ -36,7 +36,14 @@ It helps users find available vehicles (bikes, taxis, buses), check seat availab
 
 2. Open the project in **Android Studio**.
 
-3. Add your API keys (Google Maps, Firebase) in the appropriate files.
+3. Create a `secrets.properties` file in the project root (it is git-ignored) with your Google Cloud keys:
+
+   ```properties
+   MAPS_API_KEY=your_maps_key
+   PLACES_API_KEY=your_places_key
+   ```
+
+   Without it the app still builds using the placeholders in `local.defaults.properties`, but maps won't load. Firebase is configured through `app/google-services.json`.
 
 4. Run the app on your emulator or Android device.
 

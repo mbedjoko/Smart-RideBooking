@@ -37,7 +37,7 @@ public class Home_screen_Driver extends AppCompatActivity {
 
         // Initialize Google Places API
         if (!Places.isInitialized()) {
-            Places.initialize(getApplicationContext(), "AIzaSyA8e5jKvVO5YQJ2sT37hjWvtO1KfRFj1RM");
+            Places.initialize(getApplicationContext(), BuildConfig.PLACES_API_KEY);
         }
 
         // Find the AutocompleteSupportFragment
